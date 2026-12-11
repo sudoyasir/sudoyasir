@@ -10,8 +10,8 @@
 ---
 
 <p align="center">
-  <a href="mailto:y451rmahar@gmail.com"><img src="https://img.shields.io/badge/Email-y451rmahar@gmail.com-blue?style=flat-square&logo=gmail" /></a>
-  <a href="https://www.sudoyasir.space"><img src="https://img.shields.io/badge/Website-sudoyasir.space-green?style=flat-square&logo=google-chrome" /></a>
+  <a href="mailto:sudoyasir@yahoo.com"><img src="https://img.shields.io/badge/Email-sudoyasir@yahoo.com-blue?style=flat-square&logo=gmail" /></a>
+  <a href="https://www.sudoyasir.com"><img src="https://img.shields.io/badge/Website-sudoyasir.com-green?style=flat-square&logo=google-chrome" /></a>
   <a href="https://github.com/sudoyasir"><img src="https://img.shields.io/badge/GitHub-@sudoyasir-black?style=flat-square&logo=github" /></a>
   <a href="https://linkedin.com/in/sudoyasir"><img src="https://img.shields.io/badge/LinkedIn-@sudoyasir-blue?style=flat-square&logo=linkedin" /></a>
 </p>
