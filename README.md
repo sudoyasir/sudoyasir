@@ -125,6 +125,9 @@ now:
   </tr>
 </table>
 
+[![Rebased cards](https://rebased.gitlab.com/sudoyasir/cards.svg)](https://rebased.gitlab.com/sudoyasir)
+
+
 </div>
 
 ### `$ ./open-source.sh`
@@ -142,5 +145,7 @@ Open source is where I learned most of what I know, so I try to pay it back with
 [Website](https://www.sudoyasir.com) · [GitHub](https://github.com/sudoyasir) · [LinkedIn](https://linkedin.com/in/sudoyasir) · [Email](mailto:sudoyasir@yahoo.com)
 
 <sub>Made with curiosity, coffee and a terminal.</sub>
+
+
 
 </div>
